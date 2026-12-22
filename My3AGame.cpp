@@ -155,7 +155,7 @@ int main(){
 	#endif
 	std::cout<<"\n";
 	std::cout<<"====================\n"; 
-	std::cout<<"Copyright JOKE Inc. and JOKE Studio\n";
+	std::cout<<"Copyright JOKE Inc. & JOKE Studio\n";
 	std::cout<<"--------------------\n"; 
 	std::cout<<"This is definitely a 3A GAME!\n";
 	std::cout<<"--------------------\n\n";
