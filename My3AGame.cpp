@@ -7,6 +7,8 @@
 This is a joke!
 */
 
+// Github: https://github.com/Gaoxdwqxql/My3AGAME 
+
 #include<iostream>
 #include<random>
 #include<ctime>
